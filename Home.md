@@ -1,6 +1,6 @@
 Welcome to the Penrose-Staircase-Generator wiki!
 
-The Penrose-Staircase-Generator can calculate ratios of the n-th "Impossible-Staircase". Together with the CFDG-Viewer, the staircase can be displayed on the computer screen.
+The Penrose-Staircase-Generator can calculate the ratio of the n-th "Impossible-Staircase". Together with the CFDG-Viewer, the staircase can then be displayed on the computer screen.
 
 ![Penrose_Stairs_035_320x200](https://user-images.githubusercontent.com/114293671/196004368-a6fc24f0-a9dc-4126-b8e4-f9d4b0c641ab.png)
 ![Penrose_Stairs_035_smallest_staircase_320x220](https://user-images.githubusercontent.com/114293671/196004410-ae9dc0aa-12be-460f-ae4e-5025f08f4ad5.png)
