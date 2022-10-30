@@ -8,3 +8,4 @@ The Penrose-Staircase-Generator can calculate the ratio of the n-th "Impossible-
 ![Penrose_Stairs_035_for_Reutersvard_and_Escher_320x214](https://user-images.githubusercontent.com/114293671/196004460-57620bec-68ab-40e0-b09a-e5c4bf4a1391.png)
 ![Penrose_Stairs_035_Castle_of_the_Wizards_320x259](https://user-images.githubusercontent.com/114293671/196005860-287e4efa-a7d0-4256-bab7-9efc3c84fe85.png)
 -->
+![The first ten Penrose-Staircases](https://user-images.githubusercontent.com/114293671/198867180-662b72d3-3a1a-4233-80ae-d40839c91544.png)
