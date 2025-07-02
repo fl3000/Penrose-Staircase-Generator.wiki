@@ -4,9 +4,42 @@ $G(n) = 2n+4$
 
 Das Ergebnis ist die n-te Stufensummenzahl, nicht die Stufensumme der n-ten Penrose-Treppe.
 
-# Anzahl Penrose-Treppen mit gleicher Stufensumme berechnen
+# Anzahl Penrose-Treppen in bestimmtem Stufensummen-Index berechnen
 
 $Q(x) = \frac{1}{2}x^2 + \frac{1}{2}x$
+ 
+<table>
+  <tr>
+    <td>Stufensummen-Index <b><i>x</i></b></td>
+    <td>Stufensumme <b><i>g</i></b></td>
+    <td>Vorkommen <b><i>Q(x)</i></b></td>
+  </tr>
+<tr>
+    <td>1</td>
+    <td>6</td>
+    <td>1</td>
+  </tr>
+<tr>
+    <td>2</td>
+    <td>8</td>
+    <td>3</td>
+  </tr>
+<tr>
+    <td>3</td>
+    <td>10</td>
+    <td>6</td>
+  </tr>
+<tr>
+    <td>4</td>
+    <td>12</td>
+    <td>10</td>
+  </tr>
+<tr>
+    <td>...</td>
+    <td>...</td>
+    <td>...</td>
+  </tr>
+</table>
 
 # Startindex einer beliebigen Stufensumme berechnen
 
