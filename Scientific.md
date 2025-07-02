@@ -1,2 +1,2 @@
-# Calculate Stairsum by the index of the n-th Penrose-Stair
+# Calculate the Stairsum by the index of the n-th Penrose-Stair
 
