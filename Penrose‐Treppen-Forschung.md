@@ -1,10 +1,10 @@
-# N-te Stufensumme berechnen
+# N-te Stufensummenzahl berechnen
 
 $G(n) = 2n+4$
 
 Das Ergebnis ist die n-te Stufensummenzahl, nicht die Stufensumme der n-ten Penrose-Treppe.
 
-# Anzahl Penrose-Treppen mit gleichem Stufenzahl-Index
+# Anzahl Penrose-Treppen mit gleicher Stufensumme berechnen
 
 $Q(x) = \frac{1}{2}x^2 + \frac{1}{2}x$
 
