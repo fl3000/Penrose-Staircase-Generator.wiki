@@ -1,3 +1,11 @@
+# N-te Stufensumme berechnen
+
+$G(n) = 2n+4$
+
+# Anzahl Penrose-Treppen mit gleichem Stufenzahl-Index
+
+$Q(x) = \frac{1}{2}x^2 + \frac{1}{2}x$
+
 # Direktes Berechnen des Treppenindex aus einer Stufensumme
 
 Die Formel für eine (genaue/näherungsweise) Berechnung des Treppenindex **_n_** der n-ten Penrose-Treppe aus einer gegebenen Stufensumme **_g_** ist:
