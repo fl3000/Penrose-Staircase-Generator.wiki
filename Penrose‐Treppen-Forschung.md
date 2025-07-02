@@ -1,6 +1,6 @@
-# Näherungsweises Berechnen des Treppenindex aus einer Stufensumme
+# Direktes Berechnen des Treppenindex aus einer Stufensumme
 
-Die Formel für die näherungsweise Berechnung des Treppenindex **_n_** der n-ten Penrose-Treppe aus einer gegebenen Stufensumme **_g_** ist:
+Die Formel für eine (genaue/näherungsweise) Berechnung des Treppenindex **_n_** der n-ten Penrose-Treppe aus einer gegebenen Stufensumme **_g_** ist:
 
 $n = \frac{1}{48} \cdot g^3 - \frac{1}{4} \cdot g^2 + \frac{11}{12} \cdot g$
 
