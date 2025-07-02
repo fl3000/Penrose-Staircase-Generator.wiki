@@ -4,7 +4,7 @@ $G(n) = 2n+4$
 
 Das Ergebnis ist die n-te Stufensummenzahl, nicht die Stufensumme der n-ten Penrose-Treppe.
 
-# Anzahl Penrose-Treppen in bestimmtem Stufensummen-Index berechnen
+# Anzahl Penrose-Treppen aus bestimmtem Stufensummen-Index berechnen
 
 $Q(x) = \frac{1}{2}x^2 + \frac{1}{2}x$
  
