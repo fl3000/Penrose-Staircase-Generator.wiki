@@ -1,0 +1,1 @@
+# Formula to calculate the Stairsum g from the n-th Penrose-Stair
