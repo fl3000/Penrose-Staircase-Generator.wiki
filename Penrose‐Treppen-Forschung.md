@@ -4,4 +4,4 @@ Die Formel für die näherungsweise Berechnung des Treppenindex **_n_** der n-te
 
 n = 1/48 * g^3 - 1/4 * g^2 + 11/12 * g
 
-wobei gilt, dass wenn sowohl **_g_** als auch **_n_** ganzzahlig sind, damit eine eindeutige Penrose-Treppe bezeichnet wird. Ist nur **_g_** ganzzahlig, dann stellt der erhaltene Fließkomma-Indexwert für **_n_** lediglich eine Näherung dar. Das liegt daran, dass es außer der allerersten Penrose-Treppe (Index=1, Stufensumme=6) immer mehrere Treppen gibt, die eine bestimmte Stufenzahl **_g_** gemeinsam haben.
+wobei gilt, dass wenn sowohl **_g_** als auch **_n_** ganzzahlig sind, damit eine eindeutige Penrose-Treppe bezeichnet wird. Ist nur **_g_** ganzzahlig, dann stellt der erhaltene Fließkomma-Indexwert für **_n_** lediglich eine Näherung dar. Das liegt daran, dass es (außer der allerersten Penrose-Treppe mit Index=1, Stufensumme=6) immer mehrere Treppen gibt, die eine bestimmte Stufenzahl **_g_** gemeinsam haben.
