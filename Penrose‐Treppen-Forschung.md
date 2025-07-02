@@ -45,7 +45,7 @@ $Q(x) = \frac{1}{2}x^2 + \frac{1}{2}x$
 
 Berechnung der jeweils ersten Penrose-Treppe mit dem Index **_n_**, welche die Stufensumme **_g_** aufweist:
 
-$n = \frac{1}{48} \cdot g^3 - \frac{1}{4} \cdot g^2 + \frac{11}{12} \cdot g$    
+$n = \frac{1}{48} \cdot g^3 - \frac{1}{4} \cdot g^2 + \frac{11}{12} \cdot g$
 
 Definitionsbereich: $g \ge 6$
 
@@ -53,3 +53,11 @@ wobei gilt, dass nur wenn sowohl **_g_** als auch **_n_** ganzzahlig sind, auch 
 
 ![PStairs_n-g-approx_graph1](https://github.com/user-attachments/assets/0142e977-4bae-4d32-a9d3-27b504f4849a)<br>
 _Die blauen Punkte zeigen, wo Penrose-Treppen liegen_
+
+# Anzahl Penrose-Treppen mit gleicher Stufensumme berechnen
+
+Berechnet wieviele Penrose-Treppen es gibt, die eine bestimmte Stufensumme gemeinsam haben.
+
+$Q(g) = \frac{1}{8} \cdot g^2 - \frac{3}{4} \cdot g + 1$
+
+Definitionsbereich: **_g_** muss eine gerade Ganzzahl größer oder gleich 6 sein.
