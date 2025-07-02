@@ -12,7 +12,9 @@ $Q(x) = \frac{1}{2}x^2 + \frac{1}{2}x$
 
 Berechnung der jeweils ersten Penrose-Treppe mit dem Index **_n_**, welche die Stufensumme **_g_** aufweist:
 
-$n = \frac{1}{48} \cdot g^3 - \frac{1}{4} \cdot g^2 + \frac{11}{12} \cdot g$
+$n = \frac{1}{48} \cdot g^3 - \frac{1}{4} \cdot g^2 + \frac{11}{12} \cdot g$    
+
+Definitionsbereich: $g \ge 6$
 
 wobei gilt, dass nur wenn sowohl **_g_** als auch **_n_** ganzzahlig sind, auch tatsächlich eine Penrose-Treppe mit der gegebenen Stufensumme existiert. Ist nur **_g_** ganzzahlig, dann gibt es zu der gegebenen Stufensumme keine Penrose-Treppe.
 
