@@ -2,6 +2,8 @@
 
 $G(n) = 2n+4$
 
+Gemeint ist hier die n-te Stufensummenzahl, nicht die Stufensumme der n-ten Penrose-Treppe.
+
 # Anzahl Penrose-Treppen mit gleichem Stufenzahl-Index
 
 $Q(x) = \frac{1}{2}x^2 + \frac{1}{2}x$
