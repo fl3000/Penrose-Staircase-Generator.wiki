@@ -1,3 +1,6 @@
+_"Es gibt keinen Zweig der Mathematik, so abstrakt er auch sein mag, der nicht eines Tages auf Phänomene der realen Welt angewendet werden kann."_
+<br>_‒ Nikolai Iwanowitsch Lobatschewski_
+
 # N-te Stufensummenzahl berechnen
 
 $G(n) = 2n+4$
